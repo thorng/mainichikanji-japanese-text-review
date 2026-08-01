@@ -1,15 +1,24 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f4f0e8">
     <title>MainichiKanji Japanese Text Review</title>
+    <meta name="description" content="MainichiKanji の日本語テキスト候補を確認する、公開・助言専用のレビュー台帳です。">
+    <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main>
-      <h1>MainichiKanji Japanese Text Review</h1>
-      <p>The advisory review console will appear after its first validated Data Machine publication.</p>
+    <a class="skip-link" href="#main">確認項目へ移動</a>
+    <header class="site-header">
+      <p class="product-name">MainichiKanji</p>
+      <p class="tool-name">日本語テキスト確認</p>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="loading-state" role="status">確認パケットを読み込んでいます…</div>
     </main>
+    <div id="quiet-status" class="visually-hidden" aria-live="polite"></div>
+    <script type="module" src="app.mjs"></script>
   </body>
 </html>
